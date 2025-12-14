@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>氨基酸学习小助手</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧬 氨基酸大冒险 🧬</h1>
+            <p>探索20种常见氨基酸的奥秘！</p>
+        </header>
+        
+        <div class="controls">
+            <button id="btn-all" class="filter-btn active" data-category="all">全部</button>
+            <button class="filter-btn" data-category="nonpolar">非极性/脂肪族</button>
+            <button class="filter-btn" data-category="aromatic">芳香族</button>
+            <button class="filter-btn" data-category="polar">极性不带电</button>
+            <button class="filter-btn" data-category="acidic">酸性 (-)</button>
+            <button class="filter-btn" data-category="basic">碱性 (+)</button>
+            <button id="btn-quiz" class="filter-btn" style="border-color: #a18cd1; color: #a18cd1; font-weight: bold; margin-left: 20px;">🧠 测验模式</button>
+        </div>
+
+        <div id="card-grid" class="card-grid">
+            <!-- Cards will be injected here by JavaScript -->
+        </div>
+
+        <div id="modal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <div id="modal-details"></div>
+            </div>
+        </div>
+
+        <div id="quiz-modal" class="modal hidden">
+            <div class="modal-content quiz-content">
+                <span class="close-quiz-btn" style="position: absolute; top: 20px; right: 30px; font-size: 2rem; cursor: pointer; color: #aaa;">&times;</span>
+                <div id="quiz-container"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
